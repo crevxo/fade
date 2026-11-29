@@ -28,9 +28,8 @@ bottom in dimmer text, normal shows nothing at all.
 ## How the auto-delete works
 
 Each task records when it was checked off. Every 30 seconds Fade drops any
-completed task past its limit and rewrites its JSON file. No daemon, no
-scheduler. If the app is not running, nothing is deleted; it catches up next
-launch. Un-checking a task clears its completion time, so it stops counting
+completed task past its limit and rewrites its JSON file. If the app is not
+running, nothing is deleted; it catches up next launch. Un-checking a task clears its completion time, so it stops counting
 down.
 
 Tasks are plain JSON, readable and editable by hand.
@@ -38,8 +37,7 @@ Tasks are plain JSON, readable and editable by hand.
 ## Updates
 
 On launch Fade asks GitHub once whether a newer release exists. If one does, a
-banner offers **Update** or **Later**. Nothing downloads unless you press
-Update.
+banner offers **Update** or **Later**.
 
 ## Installing
 
@@ -55,16 +53,10 @@ in Terminal:
 xattr -dr com.apple.quarantine /Applications/Fade.app
 ```
 
-That removes the "downloaded from the internet" flag. It's a standard macOS
-command and worth looking up rather than taking my word for it. After that the
-app opens normally for good.
+That removes the "downloaded from the internet" flag. After that the app opens
+normally.
 
 **Apple silicon only** (M1/M2/M3/M4). It will not run on an Intel Mac.
-
-## Updates
-
-Fade checks this repository for updates when it opens. It asks before
-downloading or installing anything.
 
 ## Source
 
