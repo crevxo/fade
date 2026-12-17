@@ -41,20 +41,23 @@ banner offers **Update** or **Later**.
 
 ## Installing
 
-Download the zip from the [**Releases page**](../../releases/latest), unzip it,
-and drag **Fade.app** into your Applications folder.
+Download the DMG or ZIP from the [**Releases page**](../../releases/latest).
+Open the DMG or unzip the archive, then drag **Fade.app** into your Applications folder.
 
-macOS will then refuse to open it, most likely claiming the app **"is damaged
-and can't be opened."** It isn't damaged. That is what macOS says about any app
-not signed with a paid Apple developer certificate. To clear it, run this once
-in Terminal:
+### If Apple can’t verify Fade
 
-```
-xattr -dr com.apple.quarantine /Applications/Fade.app
-```
+Fade hasn’t been notarized by Apple. Only continue if you trust the download
+and are confident it hasn’t been modified.
 
-That removes the "downloaded from the internet" flag. After that the app opens
-normally.
+1. Open **Fade** from Applications, then dismiss the verification alert.
+2. Go to **System Settings → Privacy & Security** and scroll down to **Security**.
+3. Click **Open Anyway** beside Fade and confirm.
+
+The button appears for about an hour after a blocked launch. If it’s missing,
+try opening Fade again. On managed Macs, contact your administrator.
+
+**Stop if macOS says the app is damaged or will harm your Mac.**
+See [Apple’s guide to these warnings](https://support.apple.com/en-us/102445).
 
 **Apple silicon only** (M1/M2/M3/M4). It will not run on an Intel Mac.
 
